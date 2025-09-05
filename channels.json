@@ -1,0 +1,67 @@
+{
+  "app_name": "Jazz Free TV",
+  "version": "1.0.0",
+  "whatsapp_channel": "https://whatsapp.com/channel/0029VbAyNbhJpe8aNvDko02I",
+  "channels": [
+    {
+      "name": "Apna Tv",
+      "stream_url": "http://stream3.qtelmedia.com:1935/live/apnatvweb/playlist.m3u8",
+      "category": "Entertainment",
+      "logo_url": "https://img.icons8.com/color/96/tv.png"
+    },
+    {
+      "name": "HUM TV",
+      "stream_url": "http://stream3.qtelmedia.com:1935/live/humtvweb/playlist.m3u8",
+      "category": "Entertainment",
+      "logo_url": "https://img.icons8.com/color/96/tv.png"
+    },
+    {
+      "name": "PTV SPORTS",
+      "stream_url": "http://stream3.qtelmedia.com:1935/live/ptvsportsweb/playlist.m3u8",
+      "category": "Sports",
+      "logo_url": "https://img.icons8.com/color/96/sports.png"
+    },
+    {
+      "name": "GEO NEWS",
+      "stream_url": "http://stream.jeem.tv/geo/geonewsofficial_sub/playlist.m3u8",
+      "category": "News",
+      "logo_url": "https://img.icons8.com/color/96/news.png"
+    },
+    {
+      "name": "ARY NEWS",
+      "stream_url": "http://tvtv.pk/arynews0012/arynews0012.m3u8",
+      "category": "News",
+      "logo_url": "https://img.icons8.com/color/96/news.png"
+    },
+    {
+      "name": "TEN SPORTS",
+      "stream_url": "http://5.254.101.203:1935/tensports/tensports/playlist.m3u8",
+      "category": "Sports",
+      "logo_url": "https://img.icons8.com/color/96/sports.png"
+    },
+    {
+      "name": "PTV HOME",
+      "stream_url": "http://stream3.qtelmedia.com:1935/live/ptvhomeweb/playlist.m3u8",
+      "category": "Entertainment",
+      "logo_url": "https://img.icons8.com/color/96/tv.png"
+    },
+    {
+      "name": "GEO ENT",
+      "stream_url": "http://stream.jeem.tv/geo/geoentertainment/playlist.m3u8",
+      "category": "Entertainment",
+      "logo_url": "https://img.icons8.com/color/96/tv.png"
+    },
+    {
+      "name": "DUNYA NEWS",
+      "stream_url": "http://tvtv.pk/dunyanews0013/dunyanews0013.m3u8",
+      "category": "News",
+      "logo_url": "https://img.icons8.com/color/96/news.png"
+    },
+    {
+      "name": "ARY DIGITAL",
+      "stream_url": "http://149.202.205.24:1935/DIGITAL/myStream/playlist.m3u8",
+      "category": "Entertainment",
+      "logo_url": "https://img.icons8.com/color/96/tv.png"
+    }
+  ]
+}
